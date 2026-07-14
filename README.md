@@ -1,5 +1,3 @@
-# celestproject
-
 # CelestOS
 
 CelestOS is a Linux distribution project based on Arch Linux.
